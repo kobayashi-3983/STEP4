@@ -1,0 +1,114 @@
+@charset "UTF-8";
+
+
+
+body {
+  display: flex;
+  justify-content:center;
+  background-color: rgb(223,240,255);
+}
+h1 {
+  color: rgb(22,89,156);
+}
+.container {
+  width:100%;
+  max-width:300px;
+}
+.container-wrrapper {
+  
+}
+.input-area {
+  
+  display:flex;
+  gap:10px;
+}
+#city-input {
+  flex: 1;
+  border-radius: 10px;
+  border-color: rgb(61,62,61);
+  padding:10px;
+  border: 2px solid #ddd;
+}
+#search-btn {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border:none;
+  cursor:pointer;
+  background-color: rgb(150,206,255);
+  color: #fff;
+  transition: background 0.2s;
+}
+#search-btn:hover {
+  background-color: rgb(71,152,255);
+}
+h2 {
+  color: rgb(22,89,156);
+  margin-left:60px;
+  padding-top:10px;
+}
+h3 {
+  color: rgb(22,89,156);
+}
+.today-container {
+  flex: 0 0 auto;
+  background-color: white;
+  margin: 20px 30px 20px 0px; 
+  padding:15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align:center;
+}
+.today-container h3 {
+  text-align:center;
+}
+.temp {
+  font-size:20px;
+ 
+}
+.weather-card {
+  
+}
+.forecast-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: nowrap;        
+  gap: 10px;                
+  padding: 10px 0;
+  margin-left:50px;
+}
+.forecast-card {
+  flex: 0 0 auto;
+  background-color: white;
+  padding:15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  
+}
+.forecast-card h4 {
+  margin: 4px 0;
+  color: rgb(22,89,156);
+}
+
+.forecast-card p {
+  margin: 2px 0;
+}
+.temp-min {
+ color: #0091ea;  /* 青系：最低気温 */
+  font-weight: bold;
+}
+.temp-max {
+  color: #e53935;  /* 赤系：最高気温 */
+  font-weight: bold;
+}
+.forecast-card h4.saturday {
+  color: #1976d2 !important;
+}
+
+.forecast-card h4.sunday {
+  color: #d32f2f !important;
+}
+#forecast p,
+#current-weather p {
+  text-align: center; 
+  
+}

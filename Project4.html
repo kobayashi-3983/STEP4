@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>天気アプリ</title>
+    <meta name="description" content="天気アプリを作ろう">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/Project4.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  </head>
+<body>
+  <div class="container">
+    <div class="container-wrrapper">
+    <h1>天気予報アプリ</h1>
+
+    <div class="input-area">
+      <input id="city-input" type="text" placeholder="都市名を入力 (例: 東京)" />
+      <button id="search-btn">検索</button>
+    </div>
+  </div>
+   <!------今日の天気 -->
+<div id="current-weather" class="weather-card"></div>
+    <!-- 一週間の天気 -->
+    <section>
+      <h2>7日間の天気</h2>
+      <div id="forecast" class="forecast-container"></div>
+    </section>
+  </div>
+
+  <script src="ts/Project4.js"></script>
+</body>
+</html>
